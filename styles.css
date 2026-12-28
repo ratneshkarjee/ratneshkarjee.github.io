@@ -1,0 +1,99 @@
+@font-face{font-family:Alegreya;font-weight:500;src:url(fonts/alegreya-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Alegreya;font-weight:500;font-style:italic;src:url(fonts/alegreya-latin-500-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Alegreya;font-weight:700;src:url(fonts/alegreya-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:400;src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-style:italic;src:url(fonts/alegreya-sans-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:700;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2");font-display:swap}
+
+/* Colours come from the ridge photo: mist, ridge, and rhododendron red */
+:root{
+  --ridge:#0d0b10;
+  --ink:#1d1a22;
+  --muted:#5a5661;
+  --mist:#e6e5ea;
+  --line:#c9c7cf;
+  --paper:#fff;
+  --red:#96243a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1875rem/1.6 "Alegreya Sans",Calibri,sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,1.5rem + 1.8vw,2.9rem)}
+h3{font-size:1.5rem;line-height:1.25}
+p{margin:0 0 1.1em;max-width:66ch}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(1.25rem,5vw,3rem)}
+.skip{position:absolute;left:-999px;z-index:2;background:#fff;padding:.75rem 1rem}
+.skip:focus{left:0;top:0}
+
+/* Hero */
+.hero{position:relative;min-height:min(92svh,900px);background:#a5a3ab;overflow:hidden}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.hero nav,.hero-text{position:relative;max-width:1400px;margin:0 auto;padding-inline:clamp(1.25rem,5vw,4rem)}
+.hero nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;padding-top:1.5rem}
+.hero nav a{color:var(--ridge);text-decoration:none;padding:.35rem 0}
+.hero nav a:hover{text-decoration:underline}
+.hero :focus-visible{outline-color:var(--ridge)}
+.hero-text{padding-top:clamp(2rem,6vh,4.5rem);color:var(--ridge)}
+h1{font-size:clamp(3.4rem,9.5vw,8.5rem);line-height:.92;letter-spacing:-.025em}
+.hero-text p{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);line-height:1.35;max-width:25ch;margin:1.25rem 0 0}
+
+/* Story: continues from the dark ridge at the foot of the photo */
+.story{background:var(--ridge);color:#e4e2e8;padding-block:clamp(3.5rem,8vw,6.5rem)}
+.story h2{color:#fff;margin-bottom:1.5rem}
+.story a{color:#fff}
+.story :focus-visible{outline-color:#fff}
+.story-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.story p:last-child{margin-bottom:0}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:1.5rem clamp(2rem,6vw,5rem);padding-block:clamp(4rem,9vw,7rem)}
+.lead{font:500 clamp(1.4rem,1.2rem + .8vw,1.75rem)/1.4 Alegreya,Georgia,serif}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
+
+/* Skills */
+#skills{padding-block:clamp(4rem,9vw,7rem)}
+#skills h2,.pubs h2{margin-bottom:2rem}
+.skill{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:.75rem clamp(2rem,6vw,5rem);padding-block:2rem;border-top:1px solid var(--line)}
+.skill p{margin-bottom:.8em}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.25rem;margin:0}
+dt{color:var(--muted)}
+dd{margin:0;font-weight:700}
+
+/* Publications */
+.pubs{background:var(--mist);padding-block:clamp(4rem,9vw,7rem)}
+.pubs ol{list-style:none;margin:0;padding:0}
+.pubs li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.25rem 1.5rem;padding-block:1.6rem;border-top:1px solid #b5b2bd}
+.year{font:500 1.5rem/1.25 Alegreya,Georgia,serif;color:var(--muted)}
+.pubs h3{font-weight:500;margin-bottom:.5rem;max-width:48ch;text-wrap:pretty}
+.pubs h3 a{color:var(--ink);text-decoration-color:var(--red)}
+.pubs h3 a:hover{color:var(--red)}
+.pubs p{margin:0;max-width:none}
+
+/* Contact */
+.contact{background:var(--ridge);color:#fff;padding-block:clamp(4rem,9vw,7rem)}
+.contact a{color:#fff}
+.contact :focus-visible{outline-color:#fff}
+.email{display:inline-block;margin:1.25rem 0 2rem;font:500 clamp(1.45rem,1rem + 2.6vw,2.6rem)/1.2 Alegreya,Georgia,serif}
+.contact ul{display:flex;flex-wrap:wrap;gap:1rem 2.25rem;list-style:none;margin:0;padding:0}
+.contact li a{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem 0}
+
+@media (max-width:760px){
+  body{font-size:1.125rem}
+  .hero nav{gap:0 1.25rem;font-size:1.0625rem}
+  .story-grid,.about,.skill{grid-template-columns:minmax(0,1fr)}
+  .story-grid img{max-width:15rem}
+  .photos{grid-template-columns:1fr}
+  .pubs li{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  dl{grid-template-columns:1fr;gap:0}
+  dd{margin-bottom:.6rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero-photo,.hero nav,.photos{display:none}.hero{min-height:0;background:none}.story,.contact{background:none;color:#000}.story h2,.story a,.contact a{color:#000}}
