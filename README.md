@@ -1,6 +1,6 @@
 # Ratnesh Karjee
 
-Wildlife biologist and Ph.D. student in Biology at [Ashoka University](https://www.ashoka.edu.in), combining GIS and genomics to understand the vulnerability of small mammals.
+Wildlife biologist and Ph.D. student in Biology at [Ashoka University](https://www.ashoka.edu.in), using genomics and GIS to understand the vulnerability of small mammals under environmental change scenarios.
 
 Website: https://ratneshkarjee.github.io
 
