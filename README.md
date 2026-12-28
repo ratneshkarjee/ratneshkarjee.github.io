@@ -1,6 +1,6 @@
 # Ratnesh Karjee
 
-Wildlife biologist and Ph.D. student in Biology at [Ashoka University](https://www.ashoka.edu.in), studying small mammals in Northeast India and the Western Ghats.
+Wildlife biologist and Ph.D. student in Biology at [Ashoka University](https://www.ashoka.edu.in), combining GIS and genomics to understand the vulnerability of small mammals.
 
 Website: https://ratneshkarjee.github.io
 
