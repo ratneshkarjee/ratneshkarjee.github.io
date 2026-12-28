@@ -40,7 +40,7 @@ a:hover{text-decoration-thickness:2px}
 .hero :focus-visible{outline-color:var(--ridge)}
 .hero-text{padding-top:clamp(2rem,6vh,4.5rem);color:var(--ridge)}
 h1{font-size:clamp(3.4rem,9.5vw,8.5rem);line-height:.92;letter-spacing:-.025em}
-.hero-text p{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);line-height:1.35;max-width:25ch;margin:1.25rem 0 0}
+.hero-text p{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);line-height:1.35;max-width:36ch;margin:1.25rem 0 0}
 
 /* Story: continues from the dark ridge at the foot of the photo */
 .story{background:var(--ridge);color:#e4e2e8;padding-block:clamp(3.5rem,8vw,6.5rem)}
