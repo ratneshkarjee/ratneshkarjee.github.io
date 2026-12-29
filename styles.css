@@ -104,6 +104,7 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 .pubs h3 a{color:var(--ink);text-decoration-color:#9db09a}
 .pubs h3 a:hover{color:var(--moss);text-decoration-color:currentColor}
 .pubs li p{margin:0;max-width:none}
+.pubs li>div figure{max-width:21rem;margin-top:1rem}
 .pubs figure a{display:block}
 .pubs figure img{width:100%}
 .pubs figcaption{margin-top:.5rem}
@@ -142,7 +143,7 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
   .bat figcaption{padding-inline:1.25rem}
   .research-text{padding-top:2.5rem}
   .pubs li{grid-template-columns:minmax(0,1fr)}
-  .pubs figure{margin-top:1rem}
+  .pubs figure,.pubs li>div figure{margin-top:1rem;max-width:none}
   .card{grid-template-columns:minmax(0,1fr)}
   .card>img{aspect-ratio:1;object-position:50% 20%}
   .profiles{grid-template-columns:1fr 1fr}

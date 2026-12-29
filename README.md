@@ -25,7 +25,7 @@ To add a publication, copy one `<li>` block in the Publications section and chan
 - `publications/ecohealth-2026*`: Figure 1, Dovih et al. 2026, EcoHealth. Copyright of the publisher.
 - `publications/cuckoo-bees-2024*`: detail of Figure 2, Ghosh et al. 2024, Records of the Zoological Survey of India.
 - `publications/flower-visitors-2023*`: Figure 1, Ghosh et al. 2023, Proceedings of the Zoological Society. Copyright of the publisher.
-- `publications/birds-2022*`: Figure 1, Karjee et al. 2022, Birds, CC BY 4.0.
+- `publications/birds-2022*`: Figures 1 and 4, Karjee et al. 2022, Birds, CC BY 4.0.
 - `publications/treeshrew-2019*`: Figure 1, Patra et al. 2019, International Journal of Fauna and Biological Studies. Photo by Anweshan Patra.
 - Platform icons: [Simple Icons](https://simpleicons.org), CC0.
 - Fonts: Alegreya and Alegreya Sans, SIL Open Font License.
