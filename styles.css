@@ -98,14 +98,16 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 /* Publications */
 .pubs h2{margin-bottom:2rem}
 .pubs ol{list-style:none;margin:0;padding:0}
-.pubs li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.25rem 1.5rem;padding-block:1.6rem;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:5rem minmax(0,1fr) minmax(0,21rem);gap:.25rem clamp(1.5rem,3vw,2.5rem);padding-block:1.6rem;border-top:1px solid var(--line)}
 .year{font:500 1.5rem/1.25 Alegreya,Georgia,serif;color:var(--moss)}
 .pubs h3{font-weight:500;margin-bottom:.5rem;max-width:48ch;text-wrap:pretty}
 .pubs h3 a{color:var(--ink);text-decoration-color:#9db09a}
 .pubs h3 a:hover{color:var(--moss);text-decoration-color:currentColor}
 .pubs li p{margin:0;max-width:none}
-.shrew{max-width:35rem;margin-top:1.5rem}
-.shrew figcaption{margin-top:.6rem}
+.pubs figure a{display:block}
+.pubs figure img{width:100%}
+.pubs figcaption{margin-top:.5rem}
+.pubs figcaption a{display:inline}
 .more{margin:1.5rem 0 0}
 
 /* Contact card */
@@ -140,6 +142,7 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
   .bat figcaption{padding-inline:1.25rem}
   .research-text{padding-top:2.5rem}
   .pubs li{grid-template-columns:minmax(0,1fr)}
+  .pubs figure{margin-top:1rem}
   .card{grid-template-columns:minmax(0,1fr)}
   .card>img{aspect-ratio:1;object-position:50% 20%}
   .profiles{grid-template-columns:1fr 1fr}

@@ -15,13 +15,17 @@ Website: https://ratneshkarjee.github.io
 - `index.html`: all the text. Each section starts with a comment naming it.
 - `styles.css`: colours (at the top), type and layout.
 - `script.js`: mobile menu and the highlighted section in the navigation bar.
-- `images/`: photos and `icons.svg`.
+- `images/`: photos and `icons.svg`. Figures from papers are in `images/publications/`.
 
 To add a publication, copy one `<li>` block in the Publications section and change the details.
 
 ## Photo and icon credits
 
 - `horseshoe-bat-*.webp`: [Rhinolophus rouxii](https://commons.wikimedia.org/wiki/File:Rhinolophus_rouxii.jpg) by Aditya Joshi, CC BY-SA 3.0, resized.
-- `madras-treeshrew-*.webp`: [Madras tree shrew](https://commons.wikimedia.org/wiki/File:Uday_Kiran_Madras_Tree_Shrew.jpg) by UdayKiran28, CC BY-SA 4.0, cropped and resized.
+- `publications/ecohealth-2026*`: Figure 1, Dovih et al. 2026, EcoHealth. Copyright of the publisher.
+- `publications/cuckoo-bees-2024*`: detail of Figure 2, Ghosh et al. 2024, Records of the Zoological Survey of India.
+- `publications/flower-visitors-2023*`: Figure 1, Ghosh et al. 2023, Proceedings of the Zoological Society. Copyright of the publisher.
+- `publications/birds-2022*`: Figure 1, Karjee et al. 2022, Birds, CC BY 4.0.
+- `publications/treeshrew-2019*`: Figure 1, Patra et al. 2019, International Journal of Fauna and Biological Studies. Photo by Anweshan Patra.
 - Platform icons: [Simple Icons](https://simpleicons.org), CC0.
 - Fonts: Alegreya and Alegreya Sans, SIL Open Font License.
