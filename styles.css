@@ -78,7 +78,11 @@ h1{font-size:clamp(3.3rem,9vw,8rem);line-height:.92;letter-spacing:-.025em}
 .research-text p{max-width:48ch;margin-bottom:1.6rem}
 .research-text p:last-child{margin-bottom:0}
 
-/* Research experience */
+/* Education, experience and activities */
+#education h2{margin-bottom:2.5rem}
+.follows{padding-top:0}
+.row h2{font-size:1.5rem;line-height:1.25}
+.row .when{margin:.2rem 0 0;color:var(--muted)}
 .intro{margin:1rem 0 2.5rem}
 .row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:.5rem clamp(2rem,6vw,5rem);padding-block:1.75rem;border-top:1px solid var(--line)}
 .row p{margin-bottom:.6em}
@@ -126,7 +130,7 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 .card-text{padding:clamp(1.5rem,3.5vw,2.75rem)}
 .card-text p{margin:0}
 .card .card-name{font:700 clamp(1.9rem,1.5rem + 1.4vw,2.5rem)/1.1 Alegreya,Georgia,serif;color:var(--forest);margin-bottom:.4rem}
-.email{display:inline-block;margin:1.1rem 0 1.4rem;font:500 clamp(1.25rem,1rem + 1vw,1.6rem)/1.2 Alegreya,Georgia,serif}
+.card-text .emails{margin:1.1rem 0 1.4rem;font:500 clamp(1.15rem,1rem + .7vw,1.45rem)/1.45 Alegreya,Georgia,serif;overflow-wrap:anywhere}
 .profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:.25rem 1rem;border-top:1px solid var(--line);padding-top:1.1rem}
 .profiles a{display:flex;align-items:center;gap:.65rem;padding:.5rem 0;color:var(--ink);text-decoration:none}
 .profiles a:hover{color:var(--moss)}
@@ -134,7 +138,7 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 .profiles svg{flex:none;width:1.6rem;height:1.6rem;fill:var(--moss);transition:transform .2s}
 .profiles a:hover svg{transform:scale(1.12)}
 
-@media (max-width:920px){
+@media (max-width:1000px){
   .menu-button{display:block}
   .bar nav{position:absolute;inset:100% 0 auto;display:none;flex-direction:column;gap:0;height:auto;padding:.5rem clamp(1.25rem,5vw,4rem) 1rem;background:var(--paper);border-bottom:1px solid var(--line)}
   .bar nav.open{display:flex}
