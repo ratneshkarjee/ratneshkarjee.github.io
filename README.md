@@ -17,6 +17,8 @@ Website: https://ratneshkarjee.github.io
 - `script.js`: mobile menu and the highlighted section in the navigation bar.
 - `images/`: photos and `icons.svg`. Figures from papers are in `images/publications/`.
 
+After changing `styles.css` or `script.js`, change the number after `?v=` in the top part of `index.html`. This makes browsers load the new version instead of an old saved copy.
+
 To add a publication, copy one `<li>` block in the Publications section and change the details.
 
 ## Photo and icon credits
