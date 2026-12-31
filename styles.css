@@ -80,12 +80,10 @@ h1{font-size:clamp(3.3rem,9vw,8rem);line-height:.92;letter-spacing:-.025em}
 .photos div{overflow:hidden}
 .photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
 
-/* Research interests */
-.research{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:center}
-.bat{align-self:stretch;display:flex;flex-direction:column}
-.bat img{width:100%;flex:1 1 0;min-height:0;object-fit:cover;object-position:50% 60%}
+/* Research interests: same width and columns as About me */
+.research{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:1.5rem clamp(2rem,6vw,5rem);align-items:start;max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem) clamp(4rem,9vw,7rem)}
+.bat img{width:100%;object-fit:cover;object-position:50% 60%}
 .bat figcaption{padding:.75rem 1.25rem .75rem clamp(1.25rem,5vw,3rem)}
-.research-text{padding:clamp(4rem,8vw,6.5rem) clamp(1.25rem,6vw,6rem)}
 .research-text h2{margin-bottom:2rem}
 .research-text h3{color:var(--moss);margin-bottom:.3rem}
 .research-text p{max-width:48ch;margin-bottom:1.6rem}
@@ -158,9 +156,8 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
   body{font-size:1.125rem}
   .split,.row,.research,.skill-grid,.photos{grid-template-columns:minmax(0,1fr)}
   .story .split img{max-width:15rem}
-  .bat img{flex:none;aspect-ratio:4/5}
+  .bat img{aspect-ratio:4/5}
   .bat figcaption{padding-inline:1.25rem}
-  .research-text{padding-top:2.5rem}
   .pubs li{grid-template-columns:minmax(0,1fr);gap:1rem}
   .pubs figure{max-width:20rem}
   .card{grid-template-columns:minmax(0,1fr)}
