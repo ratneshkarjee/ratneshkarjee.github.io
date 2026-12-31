@@ -67,8 +67,8 @@ a:hover{text-decoration-thickness:2px}
 .disc{--d:min(54vw,54rem,calc(100svh - 5rem));width:var(--d);left:calc(66% - var(--d)/2);top:1.5rem}
 .ridge{width:125%;left:0;bottom:-1px}
 .hero .bat{width:clamp(8rem,17vw,15rem);left:0;top:0;overflow:visible;will-change:transform;transform:translate(calc(48vw - 50%),9vh)}
-.hero-text{position:relative;z-index:1;width:min(47%,40rem);padding:clamp(2.5rem,9vh,6.5rem) 0 0 clamp(1.25rem,5vw,4rem)}
-h1{font-size:clamp(3.6rem,8.6vw,8.75rem);line-height:.86;letter-spacing:-.015em}
+.hero-text{position:relative;z-index:1;width:min(47%,40rem);padding:clamp(1.75rem,6.5svh,6.5rem) 0 0 clamp(1.25rem,5vw,4rem)}
+h1{font-size:clamp(3.6rem,min(8.6vw,13.5svh),8.75rem);line-height:.86;letter-spacing:-.015em}
 .hero-text p{font-size:clamp(1.2rem,1rem + .75vw,1.55rem);line-height:1.35;max-width:min(31ch,33vw);margin:1.4rem 0 1rem}
 .icons{display:flex;gap:.2rem;margin:0 0 1.4rem -.6rem}
 .icons a{display:grid;place-items:center;width:2.75rem;height:2.75rem;color:var(--ink)}
