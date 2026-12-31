@@ -74,26 +74,19 @@ h1{font-size:clamp(3.3rem,9vw,8rem);line-height:.92;letter-spacing:-.025em}
 .story h2{color:#fff;margin-bottom:1.5rem}
 .story p:last-child{margin-bottom:0}
 
-/* About me: details on the left, heading and text on the right */
-.role{margin:0;line-height:1.5}
-.role strong{font:700 1.5rem/1.5 Alegreya,Georgia,serif;color:var(--forest)}
-@media (min-width:761px){
-  #about h2,#about>div{grid-column:2}
-  #about .role{grid-column:1;grid-row:1/span 2}
-}
+/* About me: photo on the left, heading and text on the right */
+#about h2{margin-bottom:1.5rem}
 .lead{font:500 clamp(1.4rem,1.2rem + .8vw,1.75rem)/1.4 Alegreya,Georgia,serif}
 .photos{display:grid;grid-template-columns:1fr 1fr;gap:4px}
 .photos div{overflow:hidden}
 .photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
 
-/* Research interests: same width and columns as About me */
-.research{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:1.5rem clamp(2rem,6vw,5rem);align-items:start;max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem) clamp(4rem,9vw,7rem)}
-.bat img{width:100%;object-fit:cover;object-position:50% 60%}
-.bat figcaption{padding:.75rem 1.25rem .75rem clamp(1.25rem,5vw,3rem)}
-.research-text h2{margin-bottom:2rem}
+/* Research interests */
+.research{padding-bottom:clamp(4rem,9vw,7rem)}
+.research h2{margin-bottom:2rem}
+.research-text{row-gap:1.75rem}
 .research-text h3{color:var(--moss);margin-bottom:.3rem}
-.research-text p{max-width:48ch;margin-bottom:1.6rem}
-.research-text p:last-child{margin-bottom:0}
+.research-text p{margin-bottom:0}
 
 /* Research experience */
 .intro{margin:1rem 0 2.5rem}
@@ -135,6 +128,8 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 .more{margin:2.75rem 0 0}
 
 /* Contact card */
+.role{line-height:1.5}
+.role strong{font:700 1.5rem/1.5 Alegreya,Georgia,serif;color:var(--forest)}
 .contact{background:var(--forest);padding-block:clamp(4rem,9vw,7rem)}
 .contact h2{color:#fff;margin-bottom:2rem}
 .contact :focus-visible{outline-color:var(--moss)}
@@ -160,10 +155,8 @@ dd{margin:0 0 .6rem;font-weight:700;line-height:1.45}
 }
 @media (max-width:760px){
   body{font-size:1.125rem}
-  .split,.row,.research,.skill-grid,.photos{grid-template-columns:minmax(0,1fr)}
+  .split,.row,.skill-grid,.photos{grid-template-columns:minmax(0,1fr)}
   .story .split img{max-width:15rem}
-  .bat img{aspect-ratio:4/5}
-  .bat figcaption{padding-inline:1.25rem}
   .pubs li{grid-template-columns:minmax(0,1fr);gap:1rem}
   .pubs figure{max-width:20rem}
   .card{grid-template-columns:minmax(0,1fr)}
