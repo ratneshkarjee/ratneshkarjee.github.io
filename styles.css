@@ -56,6 +56,19 @@ h1{font-size:clamp(3.3rem,9vw,8rem);line-height:.92;letter-spacing:-.025em}
 .icons a:hover{background:var(--forest);color:#fff}
 .icons svg{width:1.5rem;height:1.5rem;fill:currentColor}
 
+/* Home photos: slide to the next one every 5 seconds (see script.js) */
+.hero-photo{transform:translateX(100%);visibility:hidden}
+.hero-photo.on,.hero-photo.off{visibility:visible;transition:transform .9s ease-in-out}
+.hero-photo.on{transform:none}
+.hero-photo.off{transform:translateX(-100%)}
+.hero-text{z-index:1}
+@media screen{
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,14,10,.72),rgba(8,14,10,.35) 50%,transparent 80%);opacity:0;transition:opacity .9s}
+  .hero.dark::after{opacity:1}
+  .hero-text,.icons a{transition:color .9s,background-color .2s}
+  .hero.dark .hero-text,.hero.dark .icons a{color:#fff}
+}
+
 /* My story */
 .story{background:var(--forest);color:#e7ebe2;padding-block:clamp(3.5rem,8vw,6.5rem)}
 .story h2{color:#fff;margin-bottom:1.5rem}

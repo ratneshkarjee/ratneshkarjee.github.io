@@ -11,6 +11,20 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); button.focus(); }
 });
 
+// Home photos: slide to the next one every 5 seconds
+const hero = document.querySelector('.hero');
+const photos = [...hero.querySelectorAll('.hero-photo')];
+let shown = 0;
+setInterval(() => {
+  const next = (shown + 1) % photos.length;
+  if (!photos[next].complete) return; // wait until the photo has loaded
+  photos.forEach(p => p.classList.remove('off'));
+  photos[shown].classList.replace('on', 'off');
+  photos[next].classList.add('on');
+  hero.classList.toggle('dark', 'dark' in photos[next].dataset);
+  shown = next;
+}, 5000);
+
 // Mark the section being read in the navigation bar
 const links = [...menu.querySelectorAll('a')];
 const sections = links.map(a => document.querySelector(a.getAttribute('href')));
