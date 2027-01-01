@@ -81,6 +81,48 @@ h1{font-size:clamp(3.6rem,min(8.6vw,13.5svh),8.75rem);line-height:.86;letter-spa
 .wing.r{transform:scaleX(var(--flap,1))}
 .wing.l{transform:scaleX(var(--flap,1))}
 
+/* Special days: greeting and decoration, added by occasions.js only on the day */
+.greeting{max-width:none;margin:0;padding:.7rem 1.25rem .5rem;background:var(--forest);color:var(--card);font:500 clamp(1.15rem,1rem + .6vw,1.5rem)/1.2 var(--label);text-align:center;text-wrap:balance}
+.greeting-quiet{background:var(--ink)}
+.greeting-blue{background:#1d3f78}
+.greeting-tribal{background:#6b2c17}
+.garland{position:absolute;inset:0 0 auto;background-repeat:repeat-x;background-position:50% 0;pointer-events:none}
+.sky{position:absolute;inset:0;pointer-events:none}
+.burst{position:absolute;width:clamp(6rem,13vw,13rem);max-width:none;translate:-50% -50%}
+.burst:nth-child(1){left:48%;top:13%}
+.burst:nth-child(2){left:90%;top:15%;width:clamp(7rem,16vw,16rem)}
+.burst:nth-child(3){left:76%;top:20%}
+.burst:nth-child(4){left:42%;top:44%;width:clamp(5rem,9vw,9rem)}
+.burst:nth-child(5){left:58%;top:22%;width:clamp(5rem,9vw,9rem)}
+.burst:nth-child(6){left:95%;top:41%;width:clamp(5rem,9vw,9rem)}
+.burst:nth-child(7){left:82%;top:42%;width:clamp(5rem,10vw,10rem)}
+.burst:nth-child(8){left:38%;top:8%;width:clamp(4rem,6vw,6rem)}
+.burst:nth-child(9){left:50%;top:60%;width:clamp(5rem,8vw,8rem)}
+@media (max-width:760px){
+  .burst{margin-top:0}
+  .burst:nth-child(1){left:14%;top:60%}
+  .burst:nth-child(2){left:86%;top:57%}
+  .burst:nth-child(3){left:60%;top:65%}
+  .burst:nth-child(4){left:12%;top:76%}
+  .burst:nth-child(5){left:38%;top:70%}
+  .burst:nth-child(6){left:88%;top:74%}
+  .burst:nth-child(n+7){display:none}
+}
+@media (prefers-reduced-motion:no-preference){
+  .burst{animation:burst 5s ease-out infinite backwards}
+  @keyframes burst{0%{transform:scale(.1);opacity:0}14%{opacity:1}30%,68%{transform:none;opacity:1}100%{transform:scale(1.1);opacity:0}}
+}
+@media (min-width:761px){
+  .hero:has(.garland){height:calc(clamp(36rem,calc(100svh - var(--bar)),60rem) + 1.75rem)}
+  .garland~.hero-text{padding-top:max(4.5rem,6.5svh)}
+}
+@media (max-width:760px){
+  .greeting{padding-top:1.3rem}
+  .garland~.hero-text{padding-top:4.25rem}
+  .hero:has(.garland){min-height:max(calc(100svh - var(--bar)),56rem)}
+}
+@media print{.greeting,.garland,.sky{display:none}}
+
 /* My story */
 .story{background:var(--forest);color:#efe6cd;padding-block:clamp(3rem,7vw,5.5rem) 0}
 .story h2{color:var(--card);margin-bottom:1.75rem}
