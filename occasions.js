@@ -99,6 +99,8 @@ const NEW_YEAR_UNTIL = '01-07';
   strip.className = `greeting greeting-${look}`;
   strip.textContent = found.map(f => f[0].replace('{year}', year)).join('. ');
   document.querySelector('.bar').after(strip);
+  // The greeting stays under the bar while scrolling, so links must stop below it
+  new ResizeObserver(() => document.documentElement.style.setProperty('--strip', `${strip.offsetHeight}px`)).observe(strip);
 
   // A garland hanging over the top of the home picture
   const ink = '#24302a';
